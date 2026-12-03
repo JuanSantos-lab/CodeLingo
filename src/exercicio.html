@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeLingo — aprenda programação no seu ritmo.">
+  <title>Exercício | CodeLingo</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- exercício -->
+<div class="app-shell">
+
+<aside class="sidebar">
+  <a class="brand brand--sidebar" href="painel.html" aria-label="CodeLingo, ir para o painel">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">code<span>Lingo</span></span>
+    </a>
+  <p class="sidebar-label">NAVEGAÇÃO</p>
+  <nav class="side-nav" aria-label="Navegação principal"><a href="painel.html" class="nav-link "><span class="nav-icon">◫</span><span>Visão geral</span></a><a href="trilhas.html" class="nav-link is-active"><span class="nav-icon">▤</span><span>Minhas trilhas</span></a><a href="conquistas.html" class="nav-link "><span class="nav-icon">♜</span><span>Conquistas</span></a><a href="ranking.html" class="nav-link "><span class="nav-icon">♛</span><span>Ranking semanal</span></a><a href="perfil.html" class="nav-link "><span class="nav-icon">◉</span><span>Meu perfil</span></a><a href="configuracoes.html" class="nav-link "><span class="nav-icon">⚙</span><span>Configurações</span></a></nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-tip"><span>✦</span><span>Um pouquinho por dia já é progresso. Continue no seu ritmo!</span></div>
+    <a href="suporte.html" class="nav-link"><span class="nav-icon">?</span><span>Ajuda e suporte</span></a>
+  </div>
+</aside>
+  <div class="main-column">
+    <header class="topbar"><div class="breadcrumb">CodeLingo <span aria-hidden="true">/</span> <strong>Desafio prático</strong></div><details class="user-menu"><summary class="user-chip"><span class="avatar">ES</span><span>Estudante</span></summary><div class="user-dropdown"><div class="user-dropdown-head"><span class="avatar">ES</span><div><strong>Estudante</strong><small>voce@exemplo.com</small></div></div><div class="user-dropdown-info"><span>✦ Nível 1 · Iniciante</span><span>0 XP</span></div><a class="user-dropdown-link" href="perfil.html">Meu perfil</a><a class="user-dropdown-link" href="configuracoes.html">Configurações</a><a class="user-dropdown-link user-dropdown-logout" href="index.html">Sair da conta →</a></div></details></header>
+    <main class="page-content">
+<div class="page-intro"><div><p class="eyebrow">PRÁTICA RÁPIDA</p><h1>Hora de testar o que você aprendeu!</h1><p>Escolha a opção que mostra corretamente um título em HTML.</p></div></div><section class="panel panel-pad" style="max-width:900px;margin:auto"><p class="eyebrow">DESAFIO 01 · HTML</p><h2 style="margin:8px 0;color:var(--purple-text);font:600 22px 'Space Grotesk',sans-serif">Qual opção cria um título principal?</h2><p style="color:var(--muted);line-height:1.6">Leia as alternativas e escolha a que você usaria para marcar o título mais importante de uma página.</p>
+<div class="exercise-options">
+  <label class="option-label"><input type="radio" name="resposta" value="a"> <code class="option-code">&lt;title&gt;Meu título&lt;/title&gt;</code></label>
+  <label class="option-label"><input type="radio" name="resposta" value="b"> <code class="option-code">&lt;h1&gt;Meu título&lt;/h1&gt;</code></label>
+  <label class="option-label"><input type="radio" name="resposta" value="c"> <code class="option-code">&lt;p title&gt;Meu título&lt;/p&gt;</code></label>
+</div>
+
+<!-- aviso que aparece quando erra ou esquece de escolher (as classes já existiam no styles.css) -->
+<p class="exercise-feedback" id="aviso" role="alert"></p>
+
+<!-- "Finalizar desafio" virou botão (antes era link e sempre dava como certo) -->
+<div class="form-actions"><a class="btn btn--light" href="licao-html-2.html">← Voltar à lição</a><button class="btn" type="button" id="finalizar">Finalizar desafio →</button></div>
+</section>
+    </main>
+  </div>
+</div>
+<script src="script.js"></script>
+<script>
+  // Confere a resposta: a certa é a opção B (<h1>).
+  // Acertou -> vai pra tela "Desafio concluído". Errou -> mostra aviso e dá pra tentar de novo.
+  var botao = document.getElementById('finalizar');
+  var aviso = document.getElementById('aviso');
+  var opcoes = document.querySelectorAll('.option-label');
+
+  function limparErro() {
+    aviso.className = 'exercise-feedback';
+    opcoes.forEach(function (o) { o.classList.remove('is-wrong'); });
+  }
+
+  // quando troca de alternativa, o aviso some
+  document.querySelectorAll('input[name="resposta"]').forEach(function (r) {
+    r.addEventListener('change', limparErro);
+  });
+
+  botao.addEventListener('click', function () {
+    var marcada = document.querySelector('input[name="resposta"]:checked');
+    limparErro();
+
+    if (!marcada) {                                   // não escolheu nada
+      aviso.textContent = 'Escolha uma alternativa antes de finalizar.';
+      aviso.className = 'exercise-feedback is-visible is-bad';
+      return;
+    }
+    if (marcada.value === 'b') {                      // acertou
+      window.location.href = 'desafio-concluido.html';
+      return;
+    }
+    marcada.parentElement.classList.add('is-wrong');  // errou: pinta a opção e avisa
+    aviso.textContent = 'Quase! Essa não é a opção certa. Releia a lição e tente de novo.';
+    aviso.className = 'exercise-feedback is-visible is-bad';
+  });
+</script>
+</body>
+</html>

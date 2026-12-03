@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeLingo — aprenda programação no seu ritmo.">
+  <title>Meu perfil | CodeLingo</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--  perfil -->
+<div class="app-shell">
+
+<aside class="sidebar">
+  <a class="brand brand--sidebar" href="painel.html" aria-label="CodeLingo, ir para o painel">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">code<span>Lingo</span></span>
+    </a>
+  <p class="sidebar-label">NAVEGAÇÃO</p>
+  <nav class="side-nav" aria-label="Navegação principal"><a href="painel.html" class="nav-link "><span class="nav-icon">◫</span><span>Visão geral</span></a><a href="trilhas.html" class="nav-link "><span class="nav-icon">▤</span><span>Minhas trilhas</span></a><a href="conquistas.html" class="nav-link "><span class="nav-icon">♜</span><span>Conquistas</span></a><a href="ranking.html" class="nav-link "><span class="nav-icon">♛</span><span>Ranking semanal</span></a><a href="perfil.html" class="nav-link is-active"><span class="nav-icon">◉</span><span>Meu perfil</span></a><a href="configuracoes.html" class="nav-link "><span class="nav-icon">⚙</span><span>Configurações</span></a></nav>
+  <div class="sidebar-bottom">
+    <div class="sidebar-tip"><span>✦</span><span>Um pouquinho por dia já é progresso. Continue no seu ritmo!</span></div>
+    <a href="suporte.html" class="nav-link"><span class="nav-icon">?</span><span>Ajuda e suporte</span></a>
+  </div>
+</aside>
+  <div class="main-column">
+    <header class="topbar"><div class="breadcrumb">CodeLingo <span aria-hidden="true">/</span> <strong>Meu perfil</strong></div><details class="user-menu"><summary class="user-chip"><span class="avatar">ES</span><span>Estudante</span></summary><div class="user-dropdown"><div class="user-dropdown-head"><span class="avatar">ES</span><div><strong>Estudante</strong><small>voce@exemplo.com</small></div></div><div class="user-dropdown-info"><span>✦ Nível 1 · Iniciante</span><span>0 XP</span></div><a class="user-dropdown-link" href="perfil.html">Meu perfil</a><a class="user-dropdown-link" href="configuracoes.html">Configurações</a><a class="user-dropdown-link user-dropdown-logout" href="index.html">Sair da conta →</a></div></details></header>
+    <main class="page-content">
+<div class="page-intro"><div><p class="eyebrow">SUA CONTA</p><h1>Meu perfil</h1><p>Confira seus dados e personalize como você aparece no CodeLingo.</p></div></div><section class="panel panel-pad"><div class="profile-header"><div class="profile-avatar">ES</div><div><h2>Estudante</h2><p>Estudante iniciante · 0 XP conquistados</p></div></div><form class="profile-form" action="perfil.html" method="get"><div class="form-row"><div class="form-field"><label for="nome">Nome</label><input id="nome" name="nome" value="Estudante"></div><div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="voce@exemplo.com"></div></div><div class="form-field"><label for="bio">Um pouco sobre você</label><input id="bio" name="bio" placeholder="Ex.: Aprendendo HTML e CSS"></div><a href="painel.html" class="btn" style="justify-self:start">Voltar ao painel</a></form></section>
+    </main>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
