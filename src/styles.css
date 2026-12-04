@@ -1,7 +1,4 @@
-/*
-  CodeLingo — estilos principais
-  Deixei as cores num só lugar para ficar fácil de ajustar se o grupo precisar.
-*/
+
 :root {
   --green-bg: #eaf1e5;
   --green-soft: #f4f7ef;
@@ -39,7 +36,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   outline-offset: 2px;
 }
 
-/* Marca e botão padrão */
+
 .brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
 .brand-mark {
   display: grid; place-items: center; flex: 0 0 auto;
@@ -72,7 +69,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .btn--text { border: 0; color: var(--purple-text); background: transparent; padding: 5px 0; min-height: auto; }
 .btn--text:hover { background: transparent; box-shadow: none; text-decoration: underline; }
 
-/* Tela de entrar/cadastro*/
+
 .auth-screen { min-height: 100vh; display: grid; grid-template-columns: 54.1667% 45.8333%; background: white; }
 .auth-hero { position: relative; min-height: 900px; padding: 97px 64px 30px; overflow: hidden; background: var(--green-bg); }
 .auth-hero .brand--large { margin-left: -16px; }
@@ -111,7 +108,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .text-link:hover { text-decoration: underline; }
 .success-note { padding: 12px 14px; border: 1px solid #cfe4d0; border-radius: 8px; background: #f1faf1; color: #426c49; font-size: 14px; }
 
-/* importação do mascote do figma deu problema, então pedi pra ia gerar uma e coloquei (tava com preguica) */
+
 .mascot-wrap { position: absolute; bottom: -2px; left: 50%; width: 340px; height: 330px; transform: translateX(-50%); }
 .mascot-shadow { position: absolute; bottom: 17px; left: 6%; width: 88%; height: 24px; border-radius: 50%; background: rgba(75, 71, 113, .12); }
 .mascot-antenna { position: absolute; z-index: 1; bottom: 227px; left: 49%; width: 7px; height: 34px; border-radius: 6px; background: #b7c7ad; }
@@ -130,7 +127,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .mascot--small { position: relative; left: auto; bottom: auto; width: 210px; height: 180px; transform: scale(.66); transform-origin: center bottom; margin: -13px 0 -25px; }
 .mascot--small .mascot-shadow { bottom: 9px; }
 
-/* Área logada */
+
 .app-shell { min-height: 100vh; display: grid; grid-template-columns: 235px minmax(0, 1fr); background: #fbfcfa; }
 .sidebar { position: sticky; top: 0; display: flex; flex-direction: column; min-height: 100vh; padding: 23px 12px 13px; border-right: 1px solid #eef1eb; background: white; }
 .sidebar .brand { margin: 0 4px 45px; }
@@ -187,7 +184,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .progress-fill { height: 100%; border-radius: inherit; background: #9b68b2; }
 .track-card-footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 9px; }
 
-/* Blocos reutilizados nas demais telas */
+
 .panel { border: 1px solid #edf1e8; border-radius: 13px; background: white; box-shadow: 0 4px 14px rgba(42, 56, 37, .025); }
 .panel-pad { padding: 24px; }
 .two-column { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); gap: 22px; }
@@ -228,7 +225,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .profile-form { max-width: 650px; display: grid; gap: 18px; margin-top: 25px; }
 .profile-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
-/* Lição */
+
 .lesson-screen { min-height: 100vh; background: #fbfcfa; }
 .lesson-topbar { height: 76px; display: flex; align-items: center; gap: 16px; padding: 0 28px; border-bottom: 1px solid #eef1eb; background: white; }
 .lesson-topbar .brand { margin-right: 18px; }
@@ -265,7 +262,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .lesson-footer-progress { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 32px; color: #89978c; font-size: 12px; }
 .lesson-footer-progress .progress-track { margin: 0; flex: 1; }
 
-/* Pergunta do exercício e tela de conclusão */
+
 .exercise-options { display: grid; gap: 10px; margin-top: 19px; }
 .option-label { display: flex; align-items: center; gap: 11px; padding: 15px; border: 1px solid #e3e9de; border-radius: 10px; background: white; color: #61705f; cursor: pointer; }
 .option-label:has(input:checked) { border-color: #a38bb5; background: #fbf8fd; }
@@ -284,7 +281,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .xp-pill { display: inline-flex; align-items: center; gap: 9px; margin: 26px 0; padding: 13px 20px; border-radius: 11px; background: #f3e7fa; color: var(--purple-text); font-weight: 700; }
 .completion-wrap .btn { min-width: 250px; }
 
-/* Configurações, suporte */
+
 .form-panel { max-width: 880px; margin: 0 auto; padding: 30px; }
 .form-panel h2 { margin: 0; color: var(--purple-text); font: 600 22px 'Space Grotesk', sans-serif; }
 .form-panel > p { color: #89978c; font-size: 14px; line-height: 1.6; }
@@ -383,7 +380,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 
-/* Dicas curtas das lições. */
+
 .lesson-tip { margin-top: 18px; padding: 13px 15px; border: 1px solid #e4eadf; border-radius: 9px; background: #f7f9f4; color: #7c8979; font-size: 13px; line-height: 1.6; }
 .lesson-tip strong { color: var(--purple-text); }
 .back-link { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 18px; color: var(--purple-text); font-size: 14px; font-weight: 700; }
@@ -395,7 +392,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 pre { white-space: pre; }
 @media (max-width: 650px) { .link-grid { grid-template-columns: 1fr; } .completion-wrap { padding: 25px 18px; } .profile-form .form-row { grid-template-columns: 1fr; } }
 
-/* Menu do perfil: clica no nome (canto direito) e abre uma janelinha com informações e o botão de sair. */
+
 .user-menu { position: relative; }
 .user-menu summary { list-style: none; cursor: pointer; }
 .user-menu summary::-webkit-details-marker { display: none; }
