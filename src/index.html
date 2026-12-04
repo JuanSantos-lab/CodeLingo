@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!--login-->
+
 <main class="auth-screen">
 <section class="auth-hero">
       <a class="brand brand--large" href="painel.html" aria-label="CodeLingo, ir para o painel">
@@ -42,12 +42,12 @@
   <div class="auth-tabs" aria-label="Acesso"><a class="auth-tab is-active" href="index.html">Entrar</a><a class="auth-tab" href="cadastro.html">Criar conta</a></div>
   <div class="auth-heading"><p class="eyebrow">CONTINUE DE ONDE PAROU</p><h2>Que bom ter você<br>de volta.</h2><p>Entre para continuar construindo seu próximo superpoder.</p></div>
   <form class="form-stack" action="painel.html" method="get">
-    <!-- type="email" + required: só aceita se tiver @ (ex.: nome@dominio.com) -->
+
     <div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required></div>
-    <!-- minlength="6": senha precisa ter no mínimo 6 caracteres -->
+
     <div class="form-field"><label for="senha">Senha</label><input id="senha" name="senha" type="password" autocomplete="current-password" placeholder="Pelo menos 6 caracteres" minlength="6" required></div>
     <a href="recuperar-senha.html" class="auth-forgot">Esqueci minha senha</a>
-    <!-- virou <button type="submit"> (antes era link) pra a validação rodar antes de ir pro painel -->
+
     <button class="btn auth-submit" type="submit">Entrar &nbsp;→</button>
   </form>
   <p class="auth-alternative">Ainda não tem uma conta? &nbsp;<a class="text-link" href="cadastro.html">Cadastre-se</a></p>
