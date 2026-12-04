@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<!-- exercício -->
+
 <div class="app-shell">
 
 <aside class="sidebar">
@@ -37,10 +37,9 @@
   <label class="option-label"><input type="radio" name="resposta" value="c"> <code class="option-code">&lt;p title&gt;Meu título&lt;/p&gt;</code></label>
 </div>
 
-<!-- aviso que aparece quando erra ou esquece de escolher (as classes já existiam no styles.css) -->
+
 <p class="exercise-feedback" id="aviso" role="alert"></p>
 
-<!-- "Finalizar desafio" virou botão (antes era link e sempre dava como certo) -->
 <div class="form-actions"><a class="btn btn--light" href="licao-html-2.html">← Voltar à lição</a><button class="btn" type="button" id="finalizar">Finalizar desafio →</button></div>
 </section>
     </main>
@@ -48,8 +47,7 @@
 </div>
 <script src="script.js"></script>
 <script>
-  // Confere a resposta: a certa é a opção B (<h1>).
-  // Acertou -> vai pra tela "Desafio concluído". Errou -> mostra aviso e dá pra tentar de novo.
+
   var botao = document.getElementById('finalizar');
   var aviso = document.getElementById('aviso');
   var opcoes = document.querySelectorAll('.option-label');
@@ -59,7 +57,7 @@
     opcoes.forEach(function (o) { o.classList.remove('is-wrong'); });
   }
 
-  // quando troca de alternativa, o aviso some
+
   document.querySelectorAll('input[name="resposta"]').forEach(function (r) {
     r.addEventListener('change', limparErro);
   });
@@ -68,16 +66,16 @@
     var marcada = document.querySelector('input[name="resposta"]:checked');
     limparErro();
 
-    if (!marcada) {                                   // não escolheu nada
+    if (!marcada) {                                   
       aviso.textContent = 'Escolha uma alternativa antes de finalizar.';
       aviso.className = 'exercise-feedback is-visible is-bad';
       return;
     }
-    if (marcada.value === 'b') {                      // acertou
+    if (marcada.value === 'b') {                      
       window.location.href = 'desafio-concluido.html';
       return;
     }
-    marcada.parentElement.classList.add('is-wrong');  // errou: pinta a opção e avisa
+    marcada.parentElement.classList.add('is-wrong'); 
     aviso.textContent = 'Quase! Essa não é a opção certa. Releia a lição e tente de novo.';
     aviso.className = 'exercise-feedback is-visible is-bad';
   });
