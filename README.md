@@ -50,38 +50,6 @@ Figma: Prototipação e validação visual das telas.
 
 Git & GitHub: Controle de versão e hospedagem do código e da documentação.
 
-Estrutura do Repositório
-
-codelingo/
-├── docs/
-│   └── dossie-codelingo.pdf      # Dossiê completo de Engenharia de Software (Cap. 1 a 6)
-├── src/
-│   ├── index.html                # Tela inicial / Login
-│   ├── cadastro.html             # Criação de conta
-│   ├── cadastro-concluido.html   # Confirmação de cadastro
-│   ├── recuperar-senha.html      # Solicitação de recuperação de senha
-│   ├── recuperacao-enviada.html  # Confirmação de envio de recuperação
-│   ├── painel.html               # Visão geral do estudante
-│   ├── trilhas.html              # Catálogo de trilhas de aprendizado
-│   ├── trilha-html.html          # Detalhes e etapas da trilha de HTML
-│   ├── trilha-css.html           # Detalhes e etapas da trilha de CSS
-│   ├── trilha-javascript.html    # Detalhes e etapas da trilha de JavaScript
-│   ├── licao-html-1.html         # Lição 01 (Parte 1)
-│   ├── licao-html-2.html         # Lição 01 (Parte 2)
-│   ├── exercicio.html            # Desafio prático de múltipla escolha
-│   ├── desafio-concluido.html    # Tela de conclusão e recompensa de XP
-│   ├── conquistas.html           # Emblemas e medalhas
-│   ├── ranking.html              # Tabela de ligas / classificação semanal
-│   ├── perfil.html               # Perfil do usuário
-│   ├── configuracoes.html        # Preferências da conta e de estudo
-│   ├── suporte.html              # Ajuda e formulário de contato
-│   ├── styles.css                # Estilos globais da aplicação
-│   └── script.js                 # Scripts de comportamento da interface
-├── .env.example                  # Modelo de variáveis de ambiente para etapas futuras
-├── .gitignore                    # Arquivos e diretórios ignorados pelo Git
-└── README.md                     # Documentação principal do repositório
-
-
 Como Executar o Projeto Localmente
 
 Como a versão atual não depende de servidor ou banco de dados, basta abrir os arquivos diretamente no navegador:
